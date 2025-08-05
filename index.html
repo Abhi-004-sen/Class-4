@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practise</title>
+    <style>
+            table,th,td{
+                  border: 2px solid black;
+                  border-collapse: collapse;
+                  text-align: center;
+            }
+      </style>
+  </head>
+  <body>
+    <!-- Block elememt -->
+    <h1 style="background-color: red; width: 50%;">Heading 1</h1>
+    <h2>heading 2</h2>
+    <h3>heading 3</h3>
+    <h4>heading 4</h4>
+    <h5>heading 5</h5>
+    <h6>heading 6</h6>
+
+    <p>the is paragraph</p>
+
+    <!-- inline block elememt -->
+     <img src="/Frontend/HTML/Class_1/A._P._J._Abdul_Kalam.jpg" alt="" height="20%" width="20%">
+
+    <form>
+      <fieldset>
+        <legend>user info</legend>
+        <label for="name">
+          Name :
+          <input
+            type="text"
+            name=""
+            id="name"
+            placeholder="enter your name here"
+            required
+        /></label>
+        <br /><br />
+        <label for="sname"
+          >LAst name :
+          <input
+            type="text"
+            name=""
+            id="sname"
+            placeholder="enter your last name" /></label
+        ><br /><br />
+        <label for="email">
+          email :
+          <input
+            type="email"
+            name=""
+            id="email"
+            placeholder="enter your email here "
+            required
+            minlength="8"
+            maxlength="20" /></label
+        ><br /><br />
+        <label for="pass"
+          >Password :
+          <input
+            type="password"
+            name=""
+            id="pass"
+            required
+            minlength="6"
+            maxlength="8" /></label
+        ><br /><br />
+        <label for="dob"
+          >Date of birth :
+          <input type="date" name="" id="dob" min="2000-01-01" /></label
+        ><br /><br />
+
+        <label for="skill">Skill : 
+            <input type="checkbox" name="skill1" id="skill1">
+            <label for="skill1">Java</label>
+             <input type="checkbox" name="skill1" id="skill2">
+            <label for="skill2">HTML</label>
+             <input type="checkbox" name="skill1" id="skill3">
+            <label for="skill3">CSS</label>
+      </label><br><br>
+
+      <label for="branch">Branch : 
+            <input type="radio" name="branch1" id="branch1">
+            <label for="branch1">CSE</label>
+            <input type="radio" name="branch1" id="branch2">
+            <label for="branch2">IT</label>
+            <input type="radio" name="branch1" id="branch3">
+            <label for="branch3">ME</label>
+
+      </label><br><br>
+        <label for="car"
+          >Car :
+          <select name="car" id="car">
+            <option value="car1">Car1</option>
+            <option value="car2">Car2</option>
+            <option value="car3">Car3</option>
+            <option value="car4" selected>Car4</option>
+          </select></label
+        ><br /><br />
+
+        <label for="browser">DataList</label>
+        <input list="browsers" name="" id="browser" />
+        <datalist id="browsers">
+          <option value="one">one</option>
+          <option value="two">two</option>
+          <option value="three">three</option>
+          <option value="four">four</option>
+        </datalist>
+<br><br>
+&nbsp;&nbsp;
+        <input type="submit">&nbsp;&nbsp;
+          <input type="reset">
+      </fieldset>
+    </form>
+
+    <h3>Normal table</h3>
+    <table>
+      <tr>
+        <th>S.No</th>
+        <th>Name</th>
+        <th>Age</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Abhishek</td>
+        <td>21</td>
+      </tr>
+      <tr>
+            <td>2</td>
+            <td>Ankit</td>
+            <td>20</td>
+      </tr>
+    </table>
+
+    <h3>Advanced Table</h3>
+    <table>
+            <tr>
+                  <th>S.No</th>
+                  <th>S_name</th>
+                  <th>S_email</th>
+            </tr>
+            <tr>
+                  <td rowspan="2">1</td>
+                  <td>Abhishek</td>
+                  <td>Abhishek@gmail.com</td>
+
+            </tr>
+               <tr>
+                  <!-- <td>2</td> -->
+                  <td colspan="2">Ankit</td>
+                  <!-- <td>Ankit@gmail.com</td> -->
+                  
+            </tr>
+               <tr>
+                  <td>3</td>
+                  <td>Vijay</td>
+                  <td rowspan="2">vijay@gmail.com</td>
+                  
+            </tr>
+            <tr>
+                  <td colspan="2">4</td>
+                  <!-- <td>Amit</td> -->
+                  <!-- <td>Amit@gmail.com</td> -->
+                  
+            </tr>
+      </table>
+
+      <h3>Advanced tags in html</h3>
+      <abbr title="Namsate">Hover me</abbr>
+      <p>a<sup>2</sup> + b<sup>2</sup></p>
+      <p>CO<sub>2</sub></p>
+      <iframe src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTUsbmTZu_uMrmJ0z--CrG-o1UIXytu1OCizQ&s" frameborder="0" ></iframe>
+      <pre>i am done
+            i am done
+      </pre>
+      <marquee behavior="" direction="">Khatam</marquee>
+
+  </body>
+</html>
